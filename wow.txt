@@ -1,4 +1,6 @@
 hello Guys, Welcome to my folder
 
 Testing commit in the cli.. this is so fun guys.. 
-Lifde in the folder is awesome
+Life in the folder is awesome
+
+I'm in jail
